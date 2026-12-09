@@ -46,7 +46,7 @@ h3{font-size:clamp(1.1rem,2.2vw,1.42rem);line-height:1.22;letter-spacing:-.032em
 .book-shelf{grid-template-columns:minmax(0,1fr)}
 .book-card{display:block;padding:1.6rem 0 1.8rem}
 .book-meta{display:flex;align-items:center;gap:clamp(.75rem,4vw,1.3rem);margin-bottom:.85rem}
-.book-cover{width:clamp(76px,21vw,112px);height:auto;aspect-ratio:595/842;object-fit:cover;border:1px solid var(--line);background:#fff;filter:grayscale(1)}
+.book-cover{width:clamp(76px,21vw,112px);height:auto;aspect-ratio:595/842;object-fit:cover;border:1px solid var(--line);background:#fff}
 .book-index{color:var(--muted)}
 .book-card .button{font-size:.79rem}
 details.note{border-top:1px solid var(--line);padding:1rem 0}
