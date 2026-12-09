@@ -66,3 +66,13 @@ footer{font-size:.83rem;color:var(--copy)}
 #books .book-card>:last-child{width:min(100%,56ch);margin-inline:auto}
 #books .book-card h3,#books .book-card p{margin-inline:auto}
 #books .book-card .button{justify-content:center;max-width:100%;white-space:normal}
+
+/* Portfolio-wide alignment; the avatar, mark, and small signature retain their placement. */
+main,footer{text-align:center}
+main .intro,main .hint,main .card p,main details.note p{margin-inline:auto}
+main .intro{max-width:42rem}
+main .buttons,main .profile-facts,main .filters,main .card-links{justify-content:center}
+main .button{justify-content:center;text-align:center}
+main .portrait figcaption{align-items:center}
+main details.note summary{text-align:center}
+@media(max-width:720px){main .page-intro,main .hero>div,main .section{padding-inline:clamp(.65rem,3vw,1.2rem)}}
